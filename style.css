@@ -744,3 +744,119 @@ body {
     border-color: rgba(255, 255, 255, 0.6);
     background-color: rgba(255, 255, 255, 0.03);
 }
+/* ===== PAGINA EXPERIENCES ===== */
+.experiences-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+.experiences-hero {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 70px;
+}
+
+.section-eyebrow {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #D4AF37; /* Oro */
+    margin-bottom: 14px;
+}
+
+.experiences-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 5vw, 3.6rem);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.experiences-hero .lead-text {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    font-weight: 300;
+    opacity: 0.85;
+}
+
+/* Griglia a 3 colonne */
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-bottom: 70px;
+}
+
+.package-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 36px 28px;
+    background: rgba(255, 255, 255, 0.02);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.package-card:hover {
+    border-color: #D4AF37;
+    transform: translateY(-4px);
+}
+
+.featured-package {
+    border-color: rgba(212, 175, 55, 0.55);
+}
+
+.package-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #D4AF37;
+    margin-bottom: 16px;
+}
+
+.package-card h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+.package-desc {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.88rem;
+    line-height: 1.75;
+    font-weight: 300;
+    opacity: 0.85;
+    margin-bottom: 24px;
+}
+
+.package-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 32px;
+    flex-grow: 1;
+}
+
+.package-features li {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    padding: 10px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    opacity: 0.9;
+}
+
+.package-card .request-btn {
+    text-align: center;
+    margin-top: auto;
+}
+
+/* Adattamento per tablet e smartphone */
+@media (max-width: 960px) {
+    .packages-grid {
+        grid-template-columns: 1fr;
+    }
+}
