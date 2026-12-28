@@ -139,7 +139,7 @@ body {
 }
 
 .brand-logo {
-    width: 320px;
+    width: 240px;
     max-width: 80vw;
     height: auto;
     display: block;
@@ -949,7 +949,7 @@ body {
 }
 
 .hero-logo {
-    max-width: 110px; /* Puoi aumentare o ridurre la grandezza del logo qui */
+    max-width: 280px; /* Puoi aumentare o ridurre la grandezza del logo qui */
     height: auto;
     margin-bottom: 24px;
     display: inline-block;
