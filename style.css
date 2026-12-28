@@ -860,3 +860,83 @@ body {
         grid-template-columns: 1fr;
     }
 }
+/* ===== SEZIONE 3 AREE IN HOMEPAGE ===== */
+.home-pillars {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+.pillars-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.pillars-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400;
+}
+
+.pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.pillar-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 40px 30px;
+    background: rgba(255, 255, 255, 0.02);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.pillar-card:hover {
+    border-color: #D4AF37; /* Oro */
+    transform: translateY(-4px);
+}
+
+.pillar-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    color: #D4AF37;
+    margin-bottom: 18px;
+}
+
+.pillar-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 14px;
+}
+
+.pillar-card p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.88rem;
+    line-height: 1.75;
+    font-weight: 300;
+    opacity: 0.85;
+    margin-bottom: 28px;
+    flex-grow: 1;
+}
+
+.pillar-link {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #D4AF37;
+    margin-top: auto;
+}
+
+/* Su smartphone le 3 card si impilano una sotto l'altra */
+@media (max-width: 960px) {
+    .pillars-grid {
+        grid-template-columns: 1fr;
+    }
+}
